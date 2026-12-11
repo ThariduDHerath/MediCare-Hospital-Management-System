@@ -30,3 +30,20 @@ A modern, responsive **Hospital Management System** built with **PHP 8+**, **MyS
    php -S localhost:8000
    ```
 4. Open `http://localhost:8000` in your browser.
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/dashboard.png)
+
+### Patient Portal
+![Patient Portal](screenshots/patient-portal.png)
+
+### Appointment Management
+![Appointments](screenshots/appointments.png)
+
+### Doctor Management
+![Doctors](screenshots/doctors.png)
