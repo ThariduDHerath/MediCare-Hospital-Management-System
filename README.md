@@ -47,3 +47,7 @@ A modern, responsive **Hospital Management System** built with **PHP 8+**, **MyS
 
 ### Doctor Management
 ![Doctors](screenshots/doctors.png)
+
+## System Architecture
+
+![MediCare HMS System Architecture](assets/architecture.png)
