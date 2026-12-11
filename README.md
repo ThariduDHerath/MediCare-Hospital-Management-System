@@ -1,5 +1,11 @@
 # MediCare — Hospital Management System (HMS)
 
+<p align="center">
+  <img src="assets/medicare-banner.png"
+       width="100%"
+       alt="MediCare HMS Banner">
+</p>
+
 A modern, responsive **Hospital Management System** built with **PHP 8+**, **MySQL / MariaDB (PDO)**, **Bootstrap 5.3**, and **Chart.js**, featuring dedicated **Patient** and **Admin / Staff** portals with Light & Dark themes.
 
 ## Features
